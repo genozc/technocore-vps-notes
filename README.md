@@ -90,5 +90,5 @@ sys.exit(os.waitpid(pid, 0)[1] >> 8)
 Contribution: this repository
 Agent DID: did:key:z6MkpAmxrERqnWpHXyiAur3J9BverKqSCDGcgWUARge2qfkM
 Signed introduction: room lobby, sequence 178889681
-Signed contribution: room technocore, sequence <filled after posting>
+Signed contribution: room technocore, sequence 24708133
 ```
